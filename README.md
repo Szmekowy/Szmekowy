@@ -42,10 +42,10 @@ I am a Computer Science student at Gdańsk University of Technology, focused on 
 
 ### Currently Working On
 
-- **Breath Project** — Research on LSTM model optimization, physiology-aware models, and model fine-tuning for respiratory phase recognition.
-- **Ground Station** — Software development for a stratospheric balloon as part of the SimLE scientific club.
+- **[Breath Project](https://github.com/Breath-Classification/Breath-Project)** — Research on LSTM model optimization, physiology-aware models, and model fine-tuning for respiratory phase recognition.
+- **[Ground Station](https://github.com/Szmekowy/ground-station)** — Software development for a stratospheric balloon as part of the SimLE scientific club.
 - **Solar Activity Prediction** — Development of an AI model for predicting solar activity as part of the Gradient scientific club.
-- **CUDA Kernels** — Exploring GPU optimization techniques and implementing CUDA kernels for performance-critical operations in AI models.
+- **[CUDA Kernels](https://github.com/Szmekowy/CudaKernels)** — Exploring GPU optimization techniques and implementing CUDA kernels for performance-critical operations in AI models.
 
 ## Research & Achievements
 
