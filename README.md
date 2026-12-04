@@ -39,6 +39,7 @@ I am a Computer Science student at Gdańsk University of Technology, focused on 
 
 - **[BrainGradient](https://github.com/Gradient-PG/BrainGradient)** — EEG signal analysis and processing using Python.
 - **[Math App Server](https://github.com/Szmekowy/Math_App_Server)** — Backend for a mathematical application with Bielik integration for automated report generation.
+- **[BestHackthon2026](https://github.com/KN-Parametr/BestHackathon2026)** — Application for detecting emergency vehicles. 
 
 ### Currently Working On
 
@@ -50,6 +51,9 @@ I am a Computer Science student at Gdańsk University of Technology, focused on 
 ## Research & Achievements
 
 Actively involved in scientific research, with a focus on Artificial Intelligence, space-related applications, and data analysis. My work includes Deep Learning, physiological signal analysis, and practical applications of AI.
+
+**[Explainable AI](https://github.com/TU-DelftD/XAI_Skin_Cancer)**
+**[Weed Detection](https://github.com/TU-BerlinB/RagwortDetection)**
 
 **Scholarships:** Rector's Scholarship · Actinium Scholarship · Talents Scholarship
 
