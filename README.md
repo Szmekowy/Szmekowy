@@ -52,8 +52,8 @@ I am a Computer Science student at Gdańsk University of Technology, focused on 
 
 Actively involved in scientific research, with a focus on Artificial Intelligence, space-related applications, and data analysis. My work includes Deep Learning, physiological signal analysis, and practical applications of AI.
 
-**[Explainable AI](https://github.com/TU-DelftD/XAI_Skin_Cancer)**
-**[Weed Detection](https://github.com/TU-BerlinB/RagwortDetection)**
+- **[Explainable AI](https://github.com/TU-DelftD/XAI_Skin_Cancer)** - Skin Cancer Detection in TU DELFT
+- **[Ragwort Detection](https://github.com/TU-BerlinB/RagwortDetection)** Ragwort Detection in TU BERLIN
 
 **Scholarships:** Rector's Scholarship · Actinium Scholarship · Talents Scholarship
 
